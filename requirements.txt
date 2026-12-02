@@ -1,0 +1,8 @@
+# focalnest — minimal environment (Python >= 3.9). Tested with the versions in brackets.
+numpy>=1.23          # (2.2.6)
+pandas>=1.5          # (2.3.2)
+scipy>=1.9           # (1.15.3)
+scikit-learn>=1.1    # (1.7.1)
+matplotlib>=3.6      # (3.10.6)  maps + point-in-polygon for merging nested nests
+# optional: only needed to read .h5ad input
+anndata>=0.9         # (0.11.4)
